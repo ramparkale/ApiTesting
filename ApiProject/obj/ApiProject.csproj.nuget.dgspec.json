@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\nilim\\OneDrive\\Desktop\\Api Testing\\ApiProject\\ApiProject\\ApiProject.csproj": {}
+    "C:\\Data-Ram\\DEVOPPS\\ApiProject\\ApiProject\\ApiProject\\ApiProject.csproj": {}
   },
   "projects": {
-    "C:\\Users\\nilim\\OneDrive\\Desktop\\Api Testing\\ApiProject\\ApiProject\\ApiProject.csproj": {
+    "C:\\Data-Ram\\DEVOPPS\\ApiProject\\ApiProject\\ApiProject\\ApiProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\nilim\\OneDrive\\Desktop\\Api Testing\\ApiProject\\ApiProject\\ApiProject.csproj",
+        "projectUniqueName": "C:\\Data-Ram\\DEVOPPS\\ApiProject\\ApiProject\\ApiProject\\ApiProject.csproj",
         "projectName": "ApiProject",
-        "projectPath": "C:\\Users\\nilim\\OneDrive\\Desktop\\Api Testing\\ApiProject\\ApiProject\\ApiProject.csproj",
-        "packagesPath": "C:\\Users\\nilim\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\nilim\\OneDrive\\Desktop\\Api Testing\\ApiProject\\ApiProject\\obj\\",
+        "projectPath": "C:\\Data-Ram\\DEVOPPS\\ApiProject\\ApiProject\\ApiProject\\ApiProject.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "C:\\Data-Ram\\DEVOPPS\\ApiProject\\ApiProject\\ApiProject\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\nilim\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
